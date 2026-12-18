@@ -1,20 +1,28 @@
 <div align="center">
 
-# Hi, I'm Balajisrinath R 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00B4D8&height=220&section=header&text=Balajisrinath%20R&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20Python%20%7C%20Full-Stack%20%7C%20AI-Integrated%20Backends&descAlignY=58&descSize=18" width="100%" alt="header" />
 
-### Software Developer | M.Sc Software Systems (2026) | Python • Full-Stack • AI-Integrated Backends
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Balajisrinath+R+%F0%9F%91%8B;M.Sc+Software+Systems+%7C+2026+Graduate;Python+%7C+FastAPI+%7C+React+%7C+Next.js;Building+AI-Integrated+Backends+%26+Full-Stack+Products;Open+to+Software+Developer+%2F+Backend+%2F+Full-Stack+Roles" alt="Typing SVG" />
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-balajisrinathr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balajisrinathr)
 [![GitHub](https://img.shields.io/badge/GitHub-RBalajisrinath-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RBalajisrinath)
 [![Email](https://img.shields.io/badge/Email-srinathrbalaji03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srinathrbalaji03@gmail.com)
 
+<br/>
+
 ![Profile Views](https://komarev.com/ghpvc/?username=RBalajisrinath&style=flat-square&color=0A66C2&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/RBalajisrinath?style=flat-square&color=00B4D8&label=Followers&logo=github)
+![Stars](https://img.shields.io/github/stars/RBalajisrinath?style=flat-square&color=00B4D8&label=Stars&logo=github)
 
 </div>
 
 ---
 
-## About Me
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding gif" />
 
 I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **6+ months of internship experience** building real-world web applications, REST APIs, and LLM-integrated backend workflows.
 
@@ -26,9 +34,11 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 - 📜 **Certified Scrum Master (CSM)** — Scrum Alliance
 - 📍 Based in India | **Immediate joiner** | Open to Software Developer / Backend / Full-Stack roles
 
+<br clear="right"/>
+
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Languages**
 
@@ -76,7 +86,7 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 🏨 Aishwaryam-INN — Live Hotel Reservation System
 > **React.js · Node.js · Express.js · MySQL · JWT**
@@ -109,7 +119,7 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 
 ---
 
-## Experience
+## 💼 Experience
 
 | Role | Company | Period |
 |---|---|---|
@@ -126,7 +136,7 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 
 ---
 
-## Certifications & Achievements
+## 🏆 Certifications & Achievements
 
 - 📜 **Certified Scrum Master (CSM)** — Scrum Alliance (2024)
 - 📜 **Full-Stack Web Engineering** — Selfmade Ninja Academy (2024)
@@ -137,24 +147,33 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-![Balajisrinath's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RBalajisrinath&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RBalajisrinath&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=RBalajisrinath&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RBalajisrinath&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=RBalajisrinath&theme=tokyonight&hide_border=true)
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=RBalajisrinath&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RBalajisrinath&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity graph" />
 
 </div>
 
 ---
 
-## Let's Connect
-
-I'm actively looking for **Software Developer / Backend / Full-Stack** opportunities. If you're hiring or want to collaborate, I'd love to chat.
+## 🤝 Let's Connect
 
 <div align="center">
+
+I'm actively looking for **Software Developer / Backend / Full-Stack** opportunities.  
+If you're hiring or want to collaborate, I'd love to chat.
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balajisrinathr)
 [![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srinathrbalaji03@gmail.com)
@@ -163,6 +182,7 @@ I'm actively looking for **Software Developer / Backend / Full-Stack** opportuni
 </div>
 
 ---
+
 <div align="center">
-  <i>"Build things that work. Ship things that matter."</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00B4D8&height=120&section=footer" width="100%" alt="footer" />
 </div>
