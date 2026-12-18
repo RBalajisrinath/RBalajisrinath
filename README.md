@@ -8,6 +8,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-RBalajisrinath-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RBalajisrinath)
 [![Email](https://img.shields.io/badge/Email-srinathrbalaji03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srinathrbalaji03@gmail.com)
 
+![Profile Views](https://komarev.com/ghpvc/?username=RBalajisrinath&style=flat-square&color=0A66C2&label=Profile+Views)
+
 </div>
 
 ---
@@ -141,6 +143,8 @@ I'm a 2026 M.Sc Software Systems graduate from Kongu Engineering College with **
 
 ![Balajisrinath's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RBalajisrinath&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RBalajisrinath&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=RBalajisrinath&theme=tokyonight&hide_border=true)
 
 </div>
 
